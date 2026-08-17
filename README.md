@@ -47,4 +47,5 @@ We believe consumers respect hard boundaries. Here are ours:
 ---
 
 **Demand better. Expect more.**
+
 *Diamond Precision, Deliver Excellence.*
