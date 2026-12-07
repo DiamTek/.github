@@ -11,7 +11,7 @@ You deserve better. You just forgot what "better" looks like.
 
 ## Who is Behind This?
 
-DiamTek is not a faceless legacy corporation. It was founded and is actively developed by **Alexéy Shishkin**, a 16-year-old high school student based in Sweden. 
+DiamTek is not a faceless legacy corporation. It was founded and is actively developed by **Alexéy Shishkin**, a 17-year-old high school student based in Sweden. 
 
 While the industry is bogged down by bureaucracy and shareholder greed, DiamTek is being built from the ground up. Starting here isn't a limitation; it is our greatest advantage. We have no corporate baggage, no board of directors demanding anti-consumer monetization, and absolutely no reason to compromise our morals for a quick profit. We don't answer to investors. We answer to you.
 
