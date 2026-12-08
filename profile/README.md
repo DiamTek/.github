@@ -1,6 +1,6 @@
 # DiamTek
 
-> **Diamond Precision, Deliver Excellence**
+> **Demand Precision, Deliver Excellence**
 
 ### Ask Yourself This:
 When was the last time you used a piece of software and felt like a respected user rather than a product to be monetized? Why have we collectively accepted that an "update" often means our devices will run slower? Why do we pay premium prices, only to be locked out of our own systems, denied the right to repair, and forced into subscriptions for basic features? 
@@ -48,4 +48,4 @@ We believe consumers respect hard boundaries. Here are ours:
 
 **Demand better. Expect more.**
 
-*Diamond Precision, Deliver Excellence.*
+*Demand Precision, Deliver Excellence.*
